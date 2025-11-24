@@ -5,7 +5,7 @@ this is the main code
 just login blynk.io
 with charvik******@gmail.com&suntracking (contact for info)
 go to dashboard
-and connect your components with USB-A cable to the laptop
+and connect your components with USB-A cable to the laptop 
 
 open Arduino
 check the port and board
